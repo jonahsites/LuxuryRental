@@ -8,13 +8,13 @@
 }
 
 :root {
-  --exclusive-gold: #C5A47E;
-  --exclusive-black: #050505;
-  --exclusive-onyx: #0A0A0A;
+  --lux-gold: #C5A47E;
+  --lux-black: #050505;
+  --lux-onyx: #0A0A0A;
 }
 
 body {
-  background-color: var(--exclusive-black);
+  background-color: var(--lux-black);
   color: white;
   margin: 0;
   -webkit-font-smoothing: antialiased;
@@ -22,7 +22,7 @@ body {
 
 /* Custom selection color */
 ::selection {
-  background: var(--exclusive-gold);
+  background: var(--lux-gold);
   color: black;
 }
 

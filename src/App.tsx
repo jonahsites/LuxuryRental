@@ -7,7 +7,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, useScroll, useTransform, AnimatePresence } from 'motion/react';
 import { 
   ArrowRight,
-  Anchor, Car, Sun, Menu, X, Phone, Instagram
+  Anchor, Car, Sun, Menu, X, Phone, Instagram, Send
 } from 'lucide-react';
 
 // --- Components ---
@@ -28,12 +28,12 @@ const Navbar = () => {
         <div className="flex flex-col">
           <span className="text-[9px] font-bold tracking-[0.5em] text-[#C5A47E] uppercase">Official // Concierge</span>
           <div className="flex items-center gap-2">
-            <h1 className="text-xl font-black font-syne tracking-tighter uppercase">Exclusive Dubai</h1>
+            <h1 className="text-xl font-black font-syne tracking-tighter uppercase">Luxury Car Rental</h1>
           </div>
         </div>
         
         <div className="hidden md:flex items-center gap-12">
-          {['Fleet', 'Yachts', 'Desert', 'Legacy'].map((item) => (
+          {['Sales', 'Yachts', 'Marketing', 'Legacy'].map((item) => (
             <a key={item} href={`#${item.toLowerCase()}`} className="text-[9px] font-bold uppercase tracking-[0.4em] hover:text-[#C5A47E] transition-colors">
               {item}
             </a>
@@ -64,7 +64,7 @@ const Navbar = () => {
             exit={{ opacity: 0, y: -20 }}
             className="absolute top-full left-0 w-full bg-[#050505] border-b border-white/10 p-8 flex flex-col gap-6 md:hidden z-50"
           >
-            {['Fleet', 'Yachts', 'Desert', 'Legacy'].map((item) => (
+            {['Sales', 'Yachts', 'Marketing', 'Legacy'].map((item) => (
               <a key={item} href={`#${item.toLowerCase()}`} onClick={() => setMobileMenuOpen(false)} className="text-xs font-bold uppercase tracking-widest">
                 {item}
               </a>
@@ -97,11 +97,11 @@ const Hero = () => {
               transition={{ duration: 0.8, ease: "easeOut" }}
               className="flex flex-col gap-4 mb-8"
             >
-              <span className="text-[10px] font-bold tracking-[0.7em] text-[#C5A47E] uppercase">Curated // Fleet // Legacy</span>
+              <span className="text-[10px] font-bold tracking-[0.7em] text-[#C5A47E] uppercase">Luxury // Acquisition // Marketing</span>
               <h1 className="text-6xl md:text-9xl font-black font-syne tracking-[ -0.05em] leading-[0.85] uppercase italic italic">
-                BEYOND <br /> 
-                <span className="text-[#C5A47E]">PLATINUM</span> <br />
-                STANDARD.
+                THE <br /> 
+                <span className="text-[#C5A47E]">DUBAI</span> <br />
+                EXPERIENCE.
               </h1>
             </motion.div>
             
@@ -112,7 +112,7 @@ const Hero = () => {
               className="max-w-md"
             >
               <p className="text-xs uppercase font-bold tracking-[0.25em] leading-loose opacity-40 mb-12">
-                Experience absolute exclusivity with our precision motorcar collection and maritime fleet. Hand-curated itineraries engineered for the global elite.
+                Dubai's premier luxury sales and digital marketing concierge. We facilitate high-end acquisitions and engineer social media growth for the global elite.
               </p>
               
               <div className="bg-white/5 border border-white/10 p-8 flex flex-col gap-6 backdrop-blur-sm">
@@ -172,16 +172,16 @@ const Hero = () => {
 
 const ServiceSection = () => {
   return (
-    <section id="fleet" className="py-32 bg-[#050505] border-t border-white/10">
+    <section id="sales" className="py-32 bg-[#050505] border-t border-white/10">
       <div className="max-w-7xl mx-auto px-6 text-white">
         <div className="flex flex-col md:flex-row justify-between items-start mb-24 gap-8">
            <div className="flex flex-col gap-4">
               <span className="text-[9px] font-bold tracking-[0.6em] text-[#C5A47E] uppercase">Category // Matrix</span>
-              <h2 className="text-5xl md:text-7xl font-black font-syne uppercase tracking-tighter italic">THE FLEET <br /> <span className="opacity-20 text-white">SPECIFICATIONS</span></h2>
+              <h2 className="text-5xl md:text-7xl font-black font-syne uppercase tracking-tighter italic">LUXURY <br /> <span className="opacity-20 text-white">PORTFOLIO</span></h2>
            </div>
            <div className="max-w-md pt-4">
               <p className="text-[10px] opacity-40 font-bold uppercase tracking-[0.3em] leading-relaxed">
-                Hand-selected assets maintained to technical protocols exceeding factory specifications by 150%. All systems monitored via real-time telemetry.
+                Hand-selected luxury assets and digital growth strategies maintained to technical protocols. All transactions and campaigns monitored via precision telemetry.
               </p>
            </div>
         </div>
@@ -189,25 +189,25 @@ const ServiceSection = () => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-0.5 bg-white/10 border border-white/10">
           {[
             { 
-              t: "Elite Yachts", 
-              d: "Private charters across the Arabian Gulf. 100FT+ class vessels only.", 
-              i: "https://images.unsplash.com/photo-1540946485063-a40da27545f8?auto=format&fit=crop&q=80&w=1200",
-              tag: "100FT+ CLASS",
-              index: "88%"
-            },
-            { 
-              t: "Supercars", 
-              d: "The world's most exclusive automotive icons. 850BHP average output.", 
+              t: "Elite Sales", 
+              d: "Global acquisition of limited-run motorcars and high-value luxury assets.", 
               i: "https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&q=80&w=1200",
-              tag: "850+ BHP AVAIL.",
+              tag: "SUPERCAR ACQUISITION",
               index: "99%"
             },
             { 
-              t: "Desert VIP", 
-              d: "Luxury safari expeditions into the red dunes. Ultimate VIP hardware.", 
-              i: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1200",
-              tag: "ULTIMATE LUXURY",
-              index: "92%"
+              t: "Digital Growth", 
+              d: "Social media marketing and brand engineering for the luxury sector.", 
+              i: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1200",
+              tag: "SOCIAL MEDIA R.O.I",
+              index: "94%"
+            },
+            { 
+              t: "Yacht Sales", 
+              d: "Maritime brokerage for elite vessels. 100FT+ class acquisition specialists.", 
+              i: "https://images.unsplash.com/photo-1540946485063-a40da27545f8?auto=format&fit=crop&q=80&w=1200",
+              tag: "MARITIME EXPERTISE",
+              index: "88%"
             }
           ].map((item, idx) => (
             <motion.div 
@@ -269,9 +269,9 @@ const LegacySection = () => {
          </div>
          <div className="grid grid-cols-1 md:grid-cols-3 gap-24">
             {[
-              {y: "2018", t: "Genesis", d: "Exclusive Dubai launches with a focus on private aviation and yacht concierge."},
-              {y: "2020", t: "Fleet Zenith", d: "Integration of the first V12 supercar collective and luxury desert campsite."},
-              {y: "2024", t: "Global Hub", d: "Deployment of 24/7 digital concierge architecture for premium members."}
+              {y: "2018", t: "Genesis", d: "Luxury Car Rental launches in the heart of the Emirates with a focus on luxury assets."},
+              {y: "2021", t: "Digital Hub", d: "Integration of full-scale social media marketing and brand positioning."},
+              {y: "2024", t: "The Nexus", d: "Deployment of high-frequency luxury sales architecture for global HNWI."}
             ].map((item, i) => (
               <motion.div 
                 initial={{ opacity: 0, y: 20 }}
@@ -320,22 +320,22 @@ const ContactSection = () => {
           </p>
           
           <div className="flex flex-col gap-10">
-             <div className="flex items-center gap-6 group cursor-pointer">
+             <a href="https://wa.me/971544950302" target="_blank" rel="noreferrer" className="flex items-center gap-6 group cursor-pointer">
                 <div className="w-14 h-14 border border-white/10 flex items-center justify-center group-hover:border-[#C5A47E] group-hover:bg-[#C5A47E]/5 transition-all rounded-full">
                    <Phone size={20} className="text-[#C5A47E]" />
                 </div>
                 <div>
-                   <span className="block text-[8px] font-mono uppercase tracking-[0.4em] opacity-20">Priority // VOICE</span>
-                   <span className="text-xl font-bold tracking-widest font-outfit uppercase">+971 58 123 4567</span>
+                   <span className="block text-[8px] font-mono uppercase tracking-[0.4em] opacity-20">Secure // WHATSAPP</span>
+                   <span className="text-xl font-bold tracking-widest font-outfit uppercase">+971 54 495 0302</span>
                 </div>
-             </div>
+             </a>
              <div className="flex items-center gap-6 group cursor-pointer">
                 <div className="w-14 h-14 border border-white/10 flex items-center justify-center group-hover:border-[#C5A47E] group-hover:bg-[#C5A47E]/5 transition-all rounded-full">
                    <Instagram size={20} className="text-[#C5A47E]" />
                 </div>
                 <div>
                    <span className="block text-[8px] font-mono uppercase tracking-[0.4em] opacity-20">Digital // ACCESS</span>
-                   <span className="text-xl font-bold tracking-widest font-outfit uppercase">@exclusive.dubai</span>
+                   <span className="text-xl font-bold tracking-widest font-outfit uppercase">@luxurycarrental.dubai</span>
                 </div>
              </div>
           </div>
@@ -359,10 +359,10 @@ const ContactSection = () => {
               <div className="flex flex-col gap-2">
                  <label className="text-[8px] font-black uppercase tracking-[0.3em] text-[#C5A47E]">Category_Selection</label>
                  <select className="bg-transparent border-b border-white/10 py-4 focus:border-[#C5A47E] outline-none font-bold text-[10px] tracking-widest appearance-none text-white uppercase cursor-pointer">
-                    <option className="bg-[#050505]">PRIVATE YACHT CHARTER</option>
-                    <option className="bg-[#050505]">SUPERCAR RENTAL</option>
-                    <option className="bg-[#050505]">VIP DESERT EXPERIENCE</option>
-                    <option className="bg-[#050505]">BESPOKE CONCIERGE</option>
+                    <option className="bg-[#050505]">LUXURY ASSET SALES</option>
+                    <option className="bg-[#050505]">SOCIAL MEDIA MARKETING</option>
+                    <option className="bg-[#050505]">SUPERCAR ACQUISITION</option>
+                    <option className="bg-[#050505]">VIP CONCIERGE</option>
                  </select>
               </div>
               <button className="w-full py-6 bg-[#C5A47E] text-black font-black uppercase text-[10px] tracking-[0.4em] hover:bg-white transition-all mt-8">
@@ -408,12 +408,12 @@ const Footer = () => (
       <div className="flex flex-col md:flex-row justify-between items-center gap-8">
         <div className="flex flex-col items-center md:items-start">
           <div className="flex items-center gap-2">
-            <span className="font-syne font-black text-xl tracking-tighter uppercase whitespace-nowrap">Exclusive Dubai</span>
+            <span className="font-syne font-black text-xl tracking-tighter uppercase whitespace-nowrap">Luxury Car Rental</span>
           </div>
           <span className="text-[8px] font-mono opacity-20 mt-1">25.2048° N, 55.2708° E</span>
         </div>
         <div className="text-[9px] font-mono opacity-30 uppercase tracking-[0.2em] text-center">
-          © 2026 // TRADEMARK REGISTERED // GLOBAL CONSORTIUM
+          © 2026 // LUXURY CAR RENTAL // DUBAI
         </div>
         <div className="flex gap-12">
           {['Privacy', 'Tactical Terms', 'Legal'].map(item => (
